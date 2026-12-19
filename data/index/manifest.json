@@ -1,0 +1,196 @@
+{
+  "sources": {
+    "sam": {
+      "source": "SAM",
+      "label": "SAM.gov (US federal)",
+      "count": 8843,
+      "sizeKb": 2030,
+      "generatedAt": "2026-12-19T10:50:53.424Z",
+      "lastAttempt": "2026-12-19T10:50:53.424Z",
+      "lastError": null,
+      "notes": [
+        "scanned 75330",
+        "closed dropped 17911",
+        "inactive dropped 0",
+        "not biddable dropped 23533",
+        "undated older than 90 days dropped 537",
+        "amendments merged 24506"
+      ],
+      "canary": "8843 vs previous 9180"
+    },
+    "prozorro": {
+      "source": "PROZORRO",
+      "label": "Prozorro (Ukraine)",
+      "count": 3477,
+      "sizeKb": 1374,
+      "generatedAt": "2026-12-19T10:52:52.891Z",
+      "lastAttempt": "2026-12-19T10:52:52.891Z",
+      "lastError": null,
+      "notes": [
+        "untitled in feed 537",
+        "details 600",
+        "detail-kept 535",
+        "detail-failed 0",
+        "pending 1175",
+        "pages 40",
+        "records 4001",
+        "kept 0",
+        "expired 472"
+      ],
+      "canary": "3477 vs previous 3769"
+    },
+    "ukfts": {
+      "source": "UK-FTS",
+      "label": "Find a Tender (UK, above threshold)",
+      "count": 3458,
+      "sizeKb": 841,
+      "generatedAt": "2026-12-19T10:53:00.811Z",
+      "lastAttempt": "2026-12-19T10:53:00.811Z",
+      "lastError": null,
+      "notes": [
+        "pages 16",
+        "releases 1547",
+        "opportunities 365",
+        "history 1182"
+      ],
+      "canary": "3458 vs previous 3465"
+    },
+    "ukcf": {
+      "source": "UK-CF",
+      "label": "Contracts Finder (UK, below threshold)",
+      "count": 498,
+      "sizeKb": 151,
+      "generatedAt": "2026-12-19T10:53:05.647Z",
+      "lastAttempt": "2026-12-19T10:53:05.647Z",
+      "lastError": null,
+      "notes": [
+        "returned 498",
+        "hit count 498",
+        "kept 498"
+      ],
+      "canary": "498 vs previous 500"
+    },
+    "austender": {
+      "source": "AUSTENDER",
+      "label": "AusTender (Australia federal)",
+      "count": 84,
+      "sizeKb": 17,
+      "generatedAt": "2026-12-19T10:53:07.514Z",
+      "lastAttempt": "2026-12-19T10:53:07.514Z",
+      "lastError": null,
+      "notes": [
+        "feed data.gov.au catalogue",
+        "url https://www.tenders.gov.au/public_data/rss/rss.xml",
+        "items 108",
+        "expired 0",
+        "aged-out 24",
+        "no closing dates in feed; retired after 35 days"
+      ],
+      "canary": "84 vs previous 82"
+    },
+    "pncp": {
+      "source": "PNCP",
+      "label": "PNCP (Brazil)",
+      "count": 23844,
+      "sizeKb": 7947,
+      "generatedAt": "2026-12-18T11:41:43.800Z",
+      "lastAttempt": "2026-12-19T10:55:54.341Z",
+      "lastError": "fetch failed reading https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270617&pagina=1&tamanhoPagina=50",
+      "notes": [
+        "requests 215",
+        "failed 0",
+        "throttled 7",
+        "pages 484",
+        "cursor 390",
+        "ring continuing"
+      ],
+      "canary": "23844 vs previous 25390"
+    },
+    "placsp": {
+      "source": "PLACSP",
+      "label": "PLACSP (Spain)",
+      "count": 3568,
+      "sizeKb": 1337,
+      "generatedAt": "2026-12-19T10:56:17.161Z",
+      "lastAttempt": "2026-12-19T10:56:17.161Z",
+      "lastError": null,
+      "notes": [
+        "backfill complete",
+        "pages 1",
+        "entries 294",
+        "kept 0",
+        "removed 0"
+      ],
+      "canary": "3568 vs previous 3910"
+    },
+    "tenderned": {
+      "source": "TENDERNED",
+      "label": "TenderNed (Netherlands)",
+      "count": 89,
+      "sizeKb": 18,
+      "generatedAt": "2026-12-19T10:53:40.175Z",
+      "lastAttempt": "2026-12-19T10:53:40.175Z",
+      "lastError": null,
+      "notes": [
+        "requests 34",
+        "listed 3400",
+        "european skipped 3134",
+        "details 0"
+      ],
+      "canary": "89 vs previous 95"
+    },
+    "bzp": {
+      "source": "BZP",
+      "label": "BZP (Poland)",
+      "count": 2700,
+      "sizeKb": 990,
+      "generatedAt": "2026-12-19T10:53:49.420Z",
+      "lastAttempt": "2026-12-19T10:53:49.420Z",
+      "lastError": null,
+      "notes": [
+        "requests 3",
+        "retried 0",
+        "days 2",
+        "read 330",
+        "backfill complete"
+      ],
+      "canary": "2700 vs previous 3251"
+    },
+    "oev": {
+      "source": "OEV",
+      "label": "oeffentlichevergabe.de (Germany)",
+      "count": 60,
+      "sizeKb": 20,
+      "generatedAt": "2026-12-19T10:53:51.200Z",
+      "lastAttempt": "2026-12-19T10:53:51.200Z",
+      "lastError": null,
+      "notes": [
+        "days 1",
+        "notices 797",
+        "kept 5",
+        "eu skipped 455",
+        "backfill complete"
+      ],
+      "canary": "60 vs previous 58"
+    },
+    "doffin": {
+      "source": "DOFFIN",
+      "label": "Doffin (Norway)",
+      "count": 1285,
+      "sizeKb": 331,
+      "generatedAt": "2026-12-19T10:54:49.466Z",
+      "lastAttempt": "2026-12-19T10:54:49.466Z",
+      "lastError": null,
+      "notes": [
+        "1312 active; reached the oldest with a second, ascending sweep (+309)",
+        "requests 20",
+        "active 1312",
+        "kept 1285"
+      ],
+      "canary": "1285 vs previous 1268"
+    }
+  },
+  "generatedAt": "2026-12-19T10:56:17.170Z",
+  "runStartedAt": "2026-12-19T10:50:45.965Z",
+  "runId": "50478322012"
+}
