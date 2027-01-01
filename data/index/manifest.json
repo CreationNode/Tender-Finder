@@ -1,0 +1,196 @@
+{
+  "sources": {
+    "sam": {
+      "source": "SAM",
+      "label": "SAM.gov (US federal)",
+      "count": 6302,
+      "sizeKb": 1470,
+      "generatedAt": "2027-01-01T13:45:02.009Z",
+      "lastAttempt": "2027-01-01T13:45:02.009Z",
+      "lastError": null,
+      "notes": [
+        "scanned 68508",
+        "closed dropped 18115",
+        "inactive dropped 0",
+        "not biddable dropped 21151",
+        "undated older than 90 days dropped 514",
+        "amendments merged 22426"
+      ],
+      "canary": "6302 vs previous 6562"
+    },
+    "prozorro": {
+      "source": "PROZORRO",
+      "label": "Prozorro (Ukraine)",
+      "count": 2984,
+      "sizeKb": 1226,
+      "generatedAt": "2027-01-01T13:46:26.512Z",
+      "lastAttempt": "2027-01-01T13:46:26.512Z",
+      "lastError": null,
+      "notes": [
+        "untitled in feed 370",
+        "details 370",
+        "detail-kept 370",
+        "detail-failed 0",
+        "pending 0",
+        "pages 40",
+        "records 4000",
+        "kept 0",
+        "expired 352"
+      ],
+      "canary": "2984 vs previous 3326"
+    },
+    "ukfts": {
+      "source": "UK-FTS",
+      "label": "Find a Tender (UK, above threshold)",
+      "count": 3512,
+      "sizeKb": 854,
+      "generatedAt": "2027-01-01T13:46:30.106Z",
+      "lastAttempt": "2027-01-01T13:46:30.106Z",
+      "lastError": null,
+      "notes": [
+        "pages 3",
+        "releases 279",
+        "opportunities 28",
+        "history 251"
+      ],
+      "canary": "3512 vs previous 3521"
+    },
+    "ukcf": {
+      "source": "UK-CF",
+      "label": "Contracts Finder (UK, below threshold)",
+      "count": 486,
+      "sizeKb": 148,
+      "generatedAt": "2027-01-01T13:46:32.953Z",
+      "lastAttempt": "2027-01-01T13:46:32.953Z",
+      "lastError": null,
+      "notes": [
+        "returned 486",
+        "hit count 486",
+        "kept 486"
+      ],
+      "canary": "486 vs previous 489"
+    },
+    "austender": {
+      "source": "AUSTENDER",
+      "label": "AusTender (Australia federal)",
+      "count": 80,
+      "sizeKb": 17,
+      "generatedAt": "2026-12-23T12:29:22.326Z",
+      "lastAttempt": "2027-01-01T13:46:35.949Z",
+      "lastError": "Could not retrieve the AusTender ATM feed.\n    not discovered\n    https://www.tenders.gov.au/public_data/rss/atm.xml: HTTP 403 — <!DOCTYPE html> <html> <head> <title>Planned Shutdown</title> <style type=\"text/css\">*{padding:0;margin:0}body{font-fami\n    https://www.tenders.gov.au/atm/rss: HTTP 403 — <!DOCTYPE html> <html> <head> <title>Planned Shutdown</title> <style type=\"text/css\">*{padding:0;margin:0}body{font-fami\n    https://www.tenders.gov.au/Rss/Atm: HTTP 403 — <!DOCTYPE html> <html> <head> <title>Planned Shutdown</title> <style type=\"text/css\">*{padding:0;margin:0}body{font-fami\n  If the status is 403, it is probably bot protection against home connections — the same fetch often succeeds from a datacentre (try the Netlify probe or GitHub Actions).\n  Otherwise open https://www.tenders.gov.au/atm, copy the RSS link, and set AUSTENDER_RSS_URL.",
+      "notes": [
+        "feed data.gov.au catalogue",
+        "url https://www.tenders.gov.au/public_data/rss/rss.xml",
+        "items 106",
+        "expired 0",
+        "aged-out 26",
+        "no closing dates in feed; retired after 35 days"
+      ],
+      "canary": "80 vs previous 81"
+    },
+    "pncp": {
+      "source": "PNCP",
+      "label": "PNCP (Brazil)",
+      "count": 19396,
+      "sizeKb": 6469,
+      "generatedAt": "2027-01-01T14:00:34.085Z",
+      "lastAttempt": "2027-01-01T14:00:34.085Z",
+      "lastError": null,
+      "notes": [
+        "requests 123",
+        "failed 1",
+        "throttled 0",
+        "pages 388",
+        "cursor 352",
+        "ring continuing"
+      ],
+      "canary": "19396 vs previous 21292"
+    },
+    "placsp": {
+      "source": "PLACSP",
+      "label": "PLACSP (Spain)",
+      "count": 5025,
+      "sizeKb": 1891,
+      "generatedAt": "2027-01-01T14:01:24.933Z",
+      "lastAttempt": "2027-01-01T14:01:24.933Z",
+      "lastError": null,
+      "notes": [
+        "backfill complete",
+        "pages 2",
+        "entries 531",
+        "kept 176",
+        "removed 2"
+      ],
+      "canary": "5025 vs previous 5027"
+    },
+    "tenderned": {
+      "source": "TENDERNED",
+      "label": "TenderNed (Netherlands)",
+      "count": 88,
+      "sizeKb": 18,
+      "generatedAt": "2027-01-01T13:47:12.620Z",
+      "lastAttempt": "2027-01-01T13:47:12.620Z",
+      "lastError": null,
+      "notes": [
+        "requests 32",
+        "listed 3200",
+        "european skipped 2947",
+        "details 0"
+      ],
+      "canary": "88 vs previous 89"
+    },
+    "bzp": {
+      "source": "BZP",
+      "label": "BZP (Poland)",
+      "count": 2525,
+      "sizeKb": 940,
+      "generatedAt": "2027-01-01T13:47:22.452Z",
+      "lastAttempt": "2027-01-01T13:47:22.452Z",
+      "lastError": null,
+      "notes": [
+        "requests 3",
+        "retried 0",
+        "days 2",
+        "read 331",
+        "backfill complete"
+      ],
+      "canary": "2525 vs previous 2638"
+    },
+    "oev": {
+      "source": "OEV",
+      "label": "oeffentlichevergabe.de (Germany)",
+      "count": 68,
+      "sizeKb": 23,
+      "generatedAt": "2027-01-01T13:47:24.167Z",
+      "lastAttempt": "2027-01-01T13:47:24.167Z",
+      "lastError": null,
+      "notes": [
+        "days 1",
+        "notices 163",
+        "kept 1",
+        "eu skipped 70",
+        "backfill complete"
+      ],
+      "canary": "68 vs previous 67"
+    },
+    "doffin": {
+      "source": "DOFFIN",
+      "label": "Doffin (Norway)",
+      "count": 1374,
+      "sizeKb": 356,
+      "generatedAt": "2027-01-01T13:48:22.994Z",
+      "lastAttempt": "2027-01-01T13:48:22.994Z",
+      "lastError": null,
+      "notes": [
+        "1402 active; reached the oldest with a second, ascending sweep (+382)",
+        "requests 20",
+        "active 1402",
+        "kept 1374"
+      ],
+      "canary": "1374 vs previous 1379"
+    }
+  },
+  "generatedAt": "2027-01-01T14:01:24.945Z",
+  "runStartedAt": "2027-01-01T13:44:54.867Z",
+  "runId": "53146908238"
+}
